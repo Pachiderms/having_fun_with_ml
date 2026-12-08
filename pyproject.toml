@@ -6,6 +6,8 @@ readme = "README.md"
 requires-python = ">=3.13.2"
 dependencies = [
     "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "lab>=8.11",
     "matplotlib>=3.11.0",
     "pandas>=3.0.3",
     "scikit-learn>=1.9.0",
